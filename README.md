@@ -22,3 +22,7 @@ Products listed on the portal come from `src/lib/products.ts` in [`handcut-sh/si
 ```sh
 bun update @handcut/site-kit
 ```
+
+## License
+
+[MIT](LICENSE)
