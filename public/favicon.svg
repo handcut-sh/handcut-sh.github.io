@@ -1,5 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#111214"/>
-  <path d="M14 14h24L14 38V14Z" fill="#e3e4e8"/>
-  <path d="M50 50H26l24-24v24Z" fill="#d91c36"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>Handcut</title>
+  <style>
+    .a { fill: #111214; }
+    .b { fill: #85857e; }
+    @media (prefers-color-scheme: dark) {
+      .a { fill: #f3f3ef; }
+      .b { fill: #8f9097; }
+    }
+  </style>
+  <path class="a" d="M39.27 15.41A22 22 0 0 0 17.27 53.52Z"/>
+  <path class="b" d="M46.73 10.48A22 22 0 0 1 24.73 48.59Z"/>
 </svg>
