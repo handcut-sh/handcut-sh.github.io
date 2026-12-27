@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "bunx --bun astro dev",
     "build": "bunx --bun astro build",
-    "preview": "bunx --bun astro preview"
+    "preview": "bunx --bun astro preview",
+    "social": "bunx handcut-social --config social.json --out public/social-preview.png"
   },
   "dependencies": {
     "@handcut/site-kit": "github:handcut-sh/site-kit#main",

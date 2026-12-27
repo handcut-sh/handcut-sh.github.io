@@ -1,0 +1,13 @@
+{
+  "mode": "portal",
+  "kicker": "HANDCUT  /  OPEN-SOURCE NATIVE SOFTWARE",
+  "headlineTop": "Fast, native",
+  "headlineAccent": "tools.",
+  "description": "Small, GPU-accelerated desktop apps without Electron—for Windows, WSL, macOS and Linux.",
+  "footer": "handcut-sh.github.io  ·  github.com/handcut-sh",
+  "icon": "./assets/handcut-mark.png",
+  "products": [
+    { "name": "Shinku", "accent": "#d91c36" },
+    { "name": "Tenon", "accent": "#14877a" }
+  ]
+}
