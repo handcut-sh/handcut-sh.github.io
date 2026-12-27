@@ -1,0 +1,19 @@
+@import "@handcut/site-kit/styles/base.css";
+@source "../../node_modules/@handcut/site-kit/src";
+
+/* Handcut portal: ink-black & paper-white with crisp crimson registration accent. */
+:root {
+  --primary: #17181b;
+  --primary-foreground: #ffffff;
+  --link: #b81128;
+  --dither: #8b8d96;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #e3e4e8;
+    --primary-foreground: #111214;
+    --link: #ff6456;
+    --dither: #686b75;
+  }
+}

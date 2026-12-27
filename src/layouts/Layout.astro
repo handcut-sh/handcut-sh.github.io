@@ -1,0 +1,60 @@
+---
+import "../styles/global.css";
+import Footer from "@handcut/site-kit/components/Footer.astro";
+import Header, { type NavLink } from "@handcut/site-kit/components/Header.astro";
+import { HANDCUT_ORG } from "@handcut/site-kit/lib/products";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const {
+  title = "Handcut — Fast, native tools",
+  description = "Independent open-source software studio building fast, GPU-accelerated native desktop tools for Windows, WSL, macOS and Linux.",
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site).toString();
+const navLinks: NavLink[] = [
+  ["Tools", "#tools"],
+  ["Principles", "#principles"],
+  ["Install", "#install"],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content="Handcut" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="page">
+      <Header
+        brandName="Handcut"
+        brandHref="/"
+        iconSrc="/favicon.svg"
+        links={navLinks}
+        githubHref={HANDCUT_ORG}
+        githubLabel="Handcut on GitHub"
+        showParentBrand={false}
+      />
+      <main id="top">
+        <slot />
+      </main>
+      <Footer brandName="Handcut" iconSrc="/favicon.svg" repoHref={HANDCUT_ORG} />
+    </div>
+    <script>
+      import { initDither } from "@handcut/site-kit/scripts/dither";
+      initDither();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "handcut-portal",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bunx --bun astro dev",
+    "build": "bunx --bun astro build",
+    "preview": "bunx --bun astro preview"
+  },
+  "dependencies": {
+    "@handcut/site-kit": "github:handcut-sh/site-kit#main",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.1",
+    "tailwindcss": "4.3.5"
+  }
+}
